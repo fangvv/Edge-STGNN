@@ -22,6 +22,20 @@ Visualization:
 
 ![Visualization](figures/ch4-4-Visualization.png)
 
+## What is a Skeletal Graph? / 什么是骨骼图？
+
+A **skeletal graph** represents a human body as a graph: body joints (head, shoulders, elbows, wrists, hips, knees, ankles, ...) are **nodes**, and the bones connecting two joints are **edges**. A person moving in a video thus becomes a sequence of graphs over time — a *spatio-temporal graph* — which a GNN can process directly, independent of appearance, clothing, and background.
+
+**骨骼图（skeletal graph）** 将人体建模为图：关节（头、肩、肘、腕、髋、膝、踝等）作为**节点**，连接两个关节的骨骼作为**边**。视频中运动的人因此变成随时间变化的图序列，即*时空图*，GNN 可以直接对其建模，而无需依赖外观、服装和背景。
+
+The following two figures show the conversion from the original video (`src`) to its skeletal representation (`sk_ink`), which is exactly the input form of Edge-STGNN:
+
+下面两幅图展示了从原始视频（`src`）到骨骼表示（`sk_ink`）的转换，这正是 Edge-STGNN 的输入形式：
+
+| Original video (`src`) | Skeletal graph (`sk_ink`) |
+| --- | --- |
+| ![src](src.gif) | ![sk_ink](sk_ink.gif) |
+
 ## ⭐ Star
 
 **If you find this work useful for your research, please consider giving this repository a ⭐ star. Your support is greatly appreciated!**
